@@ -1,6 +1,6 @@
 cask "transmission-remote" do
-  version "2026.12.07.1"
-  sha256 "c4271efc588c943f163d50d40c555825e422a03916047454e80818eb32989027"
+  version "2026.12.19.1"
+  sha256 "814b3c16e062406057f1c94db16638dd240017359aead3140622992920408bf1"
 
   url "https://github.com/nickv2002/Transmission-Remote-MacOS/releases/download/v#{version}/Transmission.Remote-#{version}.zip"
   name "Transmission Remote"
@@ -18,6 +18,7 @@ cask "transmission-remote" do
   app "Transmission Remote.app"
 
   zap trash: [
+    "~/Library/Application Support/Transmission Remote",
     "~/Library/Caches/com.nickvance.transmission-remote-mac",
     "~/Library/HTTPStorages/com.nickvance.transmission-remote-mac",
     "~/Library/Preferences/com.nickvance.transmission-remote-mac.plist",
