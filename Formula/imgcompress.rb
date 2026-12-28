@@ -11,22 +11,22 @@ class Imgcompress < Formula
   # One universal tarball serves both Mac architectures.
   on_macos do
     on_arm do
-      url "https://github.com/nickv2002/ImageCompress/releases/download/v2026.12.27.2/imgcompress-2026.12.27.2-macos-universal.tar.gz"
-      sha256 "3eba830e6d07e55d3cef3b5572664ec92d85dae8651bf67040979ebd9cfea19c"
+      url "https://github.com/nickv2002/ImageCompress/releases/download/v2026.12.27.3/imgcompress-2026.12.27.3-macos-universal.tar.gz"
+      sha256 "7eac46906f8921ba0c28e2c8b212742001ee9e9a206c206ab4f09c993a839921"
     end
     on_intel do
-      url "https://github.com/nickv2002/ImageCompress/releases/download/v2026.12.27.2/imgcompress-2026.12.27.2-macos-universal.tar.gz"
-      sha256 "3eba830e6d07e55d3cef3b5572664ec92d85dae8651bf67040979ebd9cfea19c"
+      url "https://github.com/nickv2002/ImageCompress/releases/download/v2026.12.27.3/imgcompress-2026.12.27.3-macos-universal.tar.gz"
+      sha256 "7eac46906f8921ba0c28e2c8b212742001ee9e9a206c206ab4f09c993a839921"
     end
   end
   on_linux do
     on_intel do
-      url "https://github.com/nickv2002/ImageCompress/releases/download/v2026.12.27.2/imgcompress-2026.12.27.2-linux-x86_64.tar.gz"
-      sha256 "5885ed28adf02c0c6e1691db3d9e756dda7646f718308ce111ec4ff90282b13d"
+      url "https://github.com/nickv2002/ImageCompress/releases/download/v2026.12.27.3/imgcompress-2026.12.27.3-linux-x86_64.tar.gz"
+      sha256 "5b9b68968660a6e7cc61beec286b3f83dbd77e3d47c9c83d8fd2dfd953ff5b64"
     end
     on_arm do
-      url "https://github.com/nickv2002/ImageCompress/releases/download/v2026.12.27.2/imgcompress-2026.12.27.2-linux-aarch64.tar.gz"
-      sha256 "f77509df7aba58d99a3a9ad174e0bcdb76edf804252fd1af4c06f041e20d7216"
+      url "https://github.com/nickv2002/ImageCompress/releases/download/v2026.12.27.3/imgcompress-2026.12.27.3-linux-aarch64.tar.gz"
+      sha256 "0b9654204f60af1e99a694477a33c4a0cf3f25a42f5bb9f09119216575341bd2"
     end
   end
 
