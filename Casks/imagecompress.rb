@@ -1,6 +1,6 @@
 cask "imagecompress" do
-  version "2026.12.27.1"
-  sha256 "734abb788cdcea0af4ef804ff48cc91b50a18d25c3641b69cfa021c708daa315"
+  version "2026.12.27.2"
+  sha256 "83c9c8309f833a119c3579c157073947325a068aad2fc6e286d5eed37b5021ff"
 
   url "https://github.com/nickv2002/ImageCompress/releases/download/v#{version}/ImageCompress-#{version}.zip"
   name "ImageCompress"
