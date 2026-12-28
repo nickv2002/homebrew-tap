@@ -1,6 +1,6 @@
 cask "transmission-remote" do
-  version "2026.12.19.2"
-  sha256 "f14a848ff8b8c006621574cc0ce8abf965cc2d4befa7b40c2c6345d6af2e93df"
+  version "2026.12.27.1"
+  sha256 "fdd2fc98b010c23d2eb00b29c309f265c8ee302c8bcce22651ef97ef55d177cb"
 
   url "https://github.com/nickv2002/Transmission-Remote-MacOS/releases/download/v#{version}/Transmission.Remote-#{version}.zip"
   name "Transmission Remote"
